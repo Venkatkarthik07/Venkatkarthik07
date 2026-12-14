@@ -29,18 +29,15 @@ Aspiring **Data Analyst** & B.Tech Computer Science (Artificial Intelligence) un
 
 ---
 
-### 📂 Other Repositories
-- **[Forest Fire Recognition using ML](https://github.com/Venkatkarthik07/forest-fire-recognition-using-ML)** — Forest fire detection (`Fire` / `No Fire`) using Machine Learning and Image Processing.
-- **[Kidney Stone Detection](https://github.com/Venkatkarthik07/Kidney-Stone-Detection)** — Detection model built in Jupyter Notebook.
-- **[Spam Email Detection](https://github.com/Venkatkarthik07/Spam-Email-Detection-)** — Spam classification project in Jupyter Notebook.
-- **[Travelloop](https://github.com/Venkatkarthik07/Travelloop)** — TypeScript project.
-- **[Hospital Management System](https://github.com/Venkatkarthik07/hospital-management-system)** — Java application.
-
----
-
 ### 🏆 Highlights & Experience
 - **Deloitte Data Analytics Virtual Experience Program (Forage)** — Completed hands-on tasks in data analysis, business reporting, and dashboard insights.
 - **Innova Hack Chapter 1 (Mumbai, July 2026)** — National-level hackathon participant.
+- **Additional academic & personal projects**:
+  - [Forest Fire Recognition using ML](https://github.com/Venkatkarthik07/forest-fire-recognition-using-ML) — Forest fire detection (`Fire` / `No Fire`) using Machine Learning and Image Processing.
+  - [Kidney Stone Detection](https://github.com/Venkatkarthik07/Kidney-Stone-Detection) — Detection model built in Jupyter Notebook.
+  - [Spam Email Detection](https://github.com/Venkatkarthik07/Spam-Email-Detection-) — Spam classification project in Jupyter Notebook.
+  - [Travelloop](https://github.com/Venkatkarthik07/Travelloop) — TypeScript project.
+  - [Hospital Management System](https://github.com/Venkatkarthik07/hospital-management-system) — Java application.
 
 ---
 
